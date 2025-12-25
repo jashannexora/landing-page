@@ -28,7 +28,7 @@ export function Sports() {
                   border border-yellow-700/30"
               >
                 <Icon className="text-yellow-500 text-4xl sm:text-5xl" />
-                <span className="text-center font-bold text-white text-sm sm:text-base">
+                <span className="text-center font-bold text-white text-sm sm:text-base cursor-pointer">
                   {sport.name}
                 </span>
               </div>

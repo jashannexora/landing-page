@@ -1,6 +1,6 @@
 export function Footer() {
   return (
-    <footer className="bg-black border-t border-yellow-700/30 py-8 sm:py-12">
+    <footer className="bg-black border-t border-yellow-700/30 py-8 sm:py-12 cursor-pointer">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-6 sm:mb-8">
           <p className="text-sm text-gray-400">T&C Apply • 18+ Only • Play Responsibly</p>

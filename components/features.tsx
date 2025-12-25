@@ -10,7 +10,7 @@ const features = [
 
 export function Features() {
   return (
-    <section id="features" className="py-12 sm:py-16 bg-black">
+    <section id="features" className="py-12 sm:py-16 bg-black cursor-pointer">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="space-y-4 sm:space-y-6">
           {features.map((feature, idx) => (

@@ -45,7 +45,7 @@ export function CarouselHero() {
   return (
     <>
       {/* ================= TEXT CONTENT ================= */}
-      <div className="relative z-10 w-full flex items-center justify-center px-6 py-8 bg-black">
+      <div className="relative z-10 w-full flex items-center justify-center px-6 py-8 bg-black cursor-pointer">
         <div className="text-center max-w-3xl transition-all duration-500">
           {slide.title && (
             <h1 className="text-2xl sm:text-4xl font-bold text-white mb-2">
